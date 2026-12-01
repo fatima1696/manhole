@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "id": "comet-windows",
+    "title": "Why airliner windows are rounded",
+    "family": "diorama",
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "durationSec": 74,
+    "plaque": ""
+  },
+  "accents": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "CometHook",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "pressure",
+      "component": "CometPressure",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        2,
+        4
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "corners",
+      "component": "CometCorners",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        5,
+        9
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "tank",
+      "component": "CometTank",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        10,
+        12
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "stress",
+      "component": "CometStress",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        13,
+        15
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "today",
+      "component": "CometToday",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        16,
+        16
+      ],
+      "xf": 0.35
+    }
+  ],
+  "overlays": [
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 3,
+      "offset": 1.0,
+      "x": 0.5,
+      "y": 0.22,
+      "text": "8.25 psi cabin pressure",
+      "tone": "neutral"
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 6,
+      "offset": 0.4,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "January 1954",
+      "tone": "neutral"
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 8,
+      "offset": 0.2,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "16 days later",
+      "tone": "coral"
+    },
+    {
+      "type": "counter",
+      "from": 0,
+      "to": 0,
+      "sentence": 11,
+      "sentenceEnd": 12,
+      "x": 0.5,
+      "y": 0.17,
+      "label": "Flights",
+      "fromValue": 0,
+      "toValue": 3060
+    },
+    {
+      "type": "bigNumber",
+      "from": 0,
+      "to": 0,
+      "sentence": 13,
+      "offset": 0.2,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "x3",
+      "size": 110
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 13,
+      "offset": 3.0,
+      "x": 0.5,
+      "y": 0.3,
+      "text": "Stress concentration",
+      "tone": "coral"
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 15,
+      "offset": 0.0,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "Metal fatigue",
+      "tone": "gold"
+    }
+  ]
+}
